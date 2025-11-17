@@ -439,6 +439,7 @@ a {
 .depo-slider img {
   border-radius: var(--radius-md);
   box-shadow: var(--shadow-soft);
+
 }
 
 .depo-btn {

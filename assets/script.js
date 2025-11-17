@@ -3,7 +3,9 @@ document.addEventListener("DOMContentLoaded", () => {
   const depoImages = [
     "assets/img/depoimento1.jfif",
     "assets/img/depoimento2.jpg",
-    "assets/img/depoimento3.jpg"
+    "assets/img/depoimento3.jpg",
+    "assets/img/depoimento4.jpg",
+    "assets/img/depoimento5.jpg"
   ];
 
   let currentIndex = 0;
