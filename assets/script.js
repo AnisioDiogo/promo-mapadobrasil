@@ -1,5 +1,41 @@
 // Slider simples de depoimentos
 document.addEventListener("DOMContentLoaded", () => {
+
+    const hoursEl = document.getElementById("timer-hours");
+  const minutesEl = document.getElementById("timer-minutes");
+  const secondsEl = document.getElementById("timer-seconds");
+
+  function startCountdown(totalSeconds) {
+    let remaining = totalSeconds;
+
+    function updateTimer() {
+      const hours = Math.floor(remaining / 3600);
+      const minutes = Math.floor((remaining % 3600) / 60);
+      const seconds = remaining % 60;
+
+      if (hoursEl && minutesEl && secondsEl) {
+        hoursEl.textContent = String(hours).padStart(2, "0");
+        minutesEl.textContent = String(minutes).padStart(2, "0");
+        secondsEl.textContent = String(seconds).padStart(2, "0");
+      }
+
+      if (remaining <= 0) {
+        clearInterval(intervalId);
+        // Quando zerar, recarrega a página
+        location.reload();
+        return;
+      }
+
+      remaining--;
+    }
+
+    updateTimer();
+    const intervalId = setInterval(updateTimer, 1000);
+  }
+
+  // 10 minutos = 600 segundos
+  startCountdown(10 * 60);
+
   const depoImages = [
     "assets/img/depoimento1.jfif",
     "assets/img/depoimento2.jpg",

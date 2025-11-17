@@ -85,6 +85,60 @@ a {
 }
 
 /* =========================
+   Barra de contagem regressiva
+   ========================= */
+.promo-timer {
+  background: #e02020;
+  color: #ffffff;
+  text-align: center;
+  padding: 0.75rem 1rem;
+  font-size: 0.9rem;
+}
+
+.promo-timer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.promo-timer-title {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.promo-timer-boxes {
+  margin: 0.4rem 0 0.3rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.7rem;
+}
+
+.promo-timer-box {
+  background: rgba(0, 0, 0, 0.18);
+  padding: 0.35rem 0.9rem;
+  border-radius: 10px;
+  min-width: 64px;
+}
+
+.promo-timer-box span {
+  display: block;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.promo-timer-box small {
+  display: block;
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.promo-timer-subtitle {
+  font-size: 0.8rem;
+}
+
+
+/* =========================
    3. Hero
    ========================= */
 .hero {
@@ -665,3 +719,19 @@ a {
   }
 }
 
+/* Responsivo */
+@media (max-width: 600px) {
+  .promo-timer {
+    font-size: 0.8rem;
+    padding: 0.7rem 0.5rem;
+  }
+
+  .promo-timer-box {
+    min-width: 58px;
+    padding: 0.3rem 0.6rem;
+  }
+
+  .promo-timer-box span {
+    font-size: 1.1rem;
+  }
+}
